@@ -114,7 +114,8 @@ COUNTROWS(
 
 # Dashboard Features
 
-<img width="1917" height="970" alt="Dashboard JPMC" src="https://github.com/user-attachments/assets/38061d88-85f7-43e0-8453-b85755af7646" />
+<img width="967" height="798" alt="Dashboard JPMC 2" src="https://github.com/user-attachments/assets/46621e18-fd82-4886-ba73-893c73804783" />
+
 
 ## 1. Portfolio Overview (KPI Layer)
 
@@ -162,7 +163,8 @@ COUNTROWS(
 ---
 
 # Insights Framework Page
-<img width="1624" height="788" alt="Dashboard GUIDE JPMC 3" src="https://github.com/user-attachments/assets/3a052329-d875-4ab0-a837-6adbd045b6a0" />
+<img width="1121" height="788" alt="Dashboard GUIDE JPMC 3" src="https://github.com/user-attachments/assets/48557c2d-1bfc-414a-80e2-ac3bb96ec5fb" />
+
 
 A second page explains:
 
